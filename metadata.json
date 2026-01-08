@@ -1,0 +1,5 @@
+{
+  "name": "SineWave Matrix Studio",
+  "description": "An interactive dot-matrix animation generator. Create mesmerizing visual patterns using sine wave mathematics, customize grid density, colors, and motion, or use AI to generate patterns from text descriptions.",
+  "requestFramePermissions": []
+}
